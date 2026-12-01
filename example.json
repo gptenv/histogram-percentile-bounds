@@ -1,0 +1,46 @@
+{
+  "request": {
+    "buckets": [
+      {
+        "upper": 10,
+        "cumulative_count": 4
+      },
+      {
+        "upper": 25,
+        "cumulative_count": 9
+      },
+      {
+        "upper": null,
+        "cumulative_count": 10
+      }
+    ],
+    "percentile_bps": [
+      5000,
+      9000,
+      9900
+    ]
+  },
+  "result": {
+    "samples": 10,
+    "percentiles": [
+      {
+        "percentile_bps": 5000,
+        "rank": 5,
+        "lower": 10,
+        "upper": 25
+      },
+      {
+        "percentile_bps": 9000,
+        "rank": 9,
+        "lower": 10,
+        "upper": 25
+      },
+      {
+        "percentile_bps": 9900,
+        "rank": 10,
+        "lower": 25,
+        "upper": null
+      }
+    ]
+  }
+}
